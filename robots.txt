@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /komponenter
+
+Sitemap: https://tillgodouf.se/sitemap-index.xml
